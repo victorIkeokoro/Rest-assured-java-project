@@ -1,0 +1,43 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.metadata/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Security & Config
+.env
+*.properties.local
+*.key
+*.pem
+credentials.json
+
+# Logs
+*.log
+logs/
+test-output/
+
+# Test Reports
+extent-reports/
+allure-results/
+surefire-reports/

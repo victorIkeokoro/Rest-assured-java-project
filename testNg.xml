@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="API Test Suite" thread-count="6" parallel="methods">
+   <listeners>
+       <listener class-name="com.apitesting.framework.reporting.TestReportListener"/>
+   </listeners>
+    <test name="API Scenarios">
+        <classes>
+            <class name="com.apitesting.framework.tests.TestSuiteBootstrap"/>
+            <class name="com.apitesting.framework.tests.scenarios.MemberLifecycleScenarioTest"/>
+            <class name="com.apitesting.framework.tests.scenarios.ContentPublishingScenarioTest"/>
+        </classes>
+    </test> <!-- Test -->
+
+</suite> <!-- Suite -->
